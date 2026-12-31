@@ -27,7 +27,7 @@ This repository contains every edition of CleanWeb plus a companion configuratio
 | :--- | :--- | :---: | :--- | :--- |
 | **CleanWeb (AMO Public Listed)** | [`cleanweb-firefox/`](cleanweb-firefox/) | `3.4.5` | Gecko Desktop & Android (`142.0+`, ID `cleanweb@mmkaya.github.io`) | [`releases/cleanweb-amo-public.zip`](releases/cleanweb-amo-public.zip) (`129 KB`) |
 | **CleanWeb v3 (Gecko Unlisted)** | [`cleanweb-firefox/`](cleanweb-firefox/) | `3.4.5` | Gecko Desktop & Android (`142.0+`, ID `cleanweb-v3@mmkaya.github.io`) | [`releases/cleanweb-firefox-v3.zip`](releases/cleanweb-firefox-v3.zip) (`129 KB`) |
-| **CleanWeb Filter (Chromium MV3)** | [`profanity-filter-extension/`](profanity-filter-extension/) | `2.4.4` | Chrome, Edge, Brave, Opera, Vivaldi | [`releases/profanity-filter-extension.zip`](releases/profanity-filter-extension.zip) (`132 KB`) |
+| **CleanWeb Filter (Chromium MV3)** | [`profanity-filter-extension/`](profanity-filter-extension/) | `2.4.4` | Chrome, Edge, Brave, Opera, Vivaldi, Orion (iOS/iPadOS) | [`releases/profanity-filter-extension.zip`](releases/profanity-filter-extension.zip) (`132 KB`) |
 | **APF Companion Ruleset** | [`apf-settings.json`](apf-settings.json) | `v3.4.5` | Advanced Profanity Filter import (`matchMethod: 3` Unicode `giu`) | [`apf-settings.json`](apf-settings.json) (`20 KB`) |
 
 All 15 shared core files (`rules.js`, `shared.js`, `timedtext.js`, `content.js`, `i18n.js`, popup, options, tokens, icons) are **100% SHA-256 byte-for-byte identical** across the Gecko MV2 and Chromium MV3 editions.
@@ -69,12 +69,16 @@ All 15 shared core files (`rules.js`, `shared.js`, `timedtext.js`, `content.js`,
   2. Click **Load Temporary Add-on...** and select [`cleanweb-firefox/manifest.json`](cleanweb-firefox/manifest.json).
 
 ### Option B — Chrome, Edge, Brave, Opera, Vivaldi (MV3)
-1. Clone this repo (or extract [`releases/profanity-filter-extension.zip`](releases/profanity-filter-extension.zip)).
-2. Open `chrome://extensions` (or `edge://extensions` / `brave://extensions`).
-3. Enable **Developer mode** (top right).
-4. Click **Load unpacked** and select the [`profanity-filter-extension/`](profanity-filter-extension/) folder.
+1. Install from the Chrome Web Store once approved (Item ID `mnhobekafoooagcdcpjoafpiafhlgllj`), or clone this repo / extract [`releases/profanity-filter-extension.zip`](releases/profanity-filter-extension.zip).
+2. For manual install, open `chrome://extensions` (or `edge://extensions` / `brave://extensions`), enable **Developer mode**, click **Load unpacked**, and select [`profanity-filter-extension/`](profanity-filter-extension/).
 
-### Option C — Advanced Profanity Filter (APF) Companion Config
+### Option C — iOS & iPadOS (Orion Browser)
+> **Note:** Firefox for iOS does not support browser extensions due to iOS platform restrictions.
+
+- **Orion Browser (iOS/iPadOS)** supports installing Chrome Web Store extensions directly. Use the **Chromium MV3** edition (**`CleanWeb Filter`**, [`releases/profanity-filter-extension.zip`](releases/profanity-filter-extension.zip)) rather than the Gecko MV2 package, as the MV3 build uses the standard `fetch`/`XHR` subtitle hook instead of Gecko-only `webRequest.filterResponseData`.
+- *(Alternatively, macOS/iOS developers can wrap [`profanity-filter-extension/`](profanity-filter-extension/) as a Safari Web Extension via Xcode's `safari-web-extension-converter`.)*
+
+### Option D — Advanced Profanity Filter (APF) Companion Config
 1. Open APF Settings → **Config** → **Import**.
 2. Import [`apf-settings.json`](apf-settings.json) to load the multilingual Unicode regex suite and allowlist.
 
