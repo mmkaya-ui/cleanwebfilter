@@ -1,0 +1,54 @@
+{
+  "manifest_version": 2,
+  "name": "CleanWeb v3",
+  "version": "3.4.3",
+  "description": "Bağlam farkındalıklı TR/EN/DE içerik filtresi, ağ-katmanı kelime-bazlı YouTube susturma ve sıfır takılmalı motor.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "cleanweb-v3@mmkaya.github.io",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
+    }
+  },
+  "permissions": [
+    "storage",
+    "tabs",
+    "webRequest",
+    "webRequestBlocking",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": ["shared.js", "rules.js", "timedtext.js", "background.js"]
+  },
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "CleanWeb v3"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["shared.js", "rules.js", "timedtext.js", "content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}

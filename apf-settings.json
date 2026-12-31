@@ -1,0 +1,162 @@
+{
+  "audioSitePreferences": {
+    "www.netflix.com": {
+      "apfCaptionsColor": "#ffffff"
+    }
+  },
+  "audioWordlistId": 0,
+  "censorCharacter": "*",
+  "censorFixedLength": 0,
+  "collectStats": false,
+  "contextMenu": true,
+  "customAudioSites": null,
+  "darkMode": null,
+  "defaultSubstitution": "censored",
+  "defaultWordMatchMethod": 0,
+  "defaultWordRepeat": 0,
+  "defaultWordSeparators": 0,
+  "domains": {
+    "chat.openai.com": {
+      "disabled": true
+    },
+    "chatgpt.com": {
+      "disabled": true
+    },
+    "claude.ai": {
+      "disabled": true
+    },
+    "gemini.google.com": {
+      "disabled": true
+    },
+    "openrouter.ai": {
+      "disabled": true
+    }
+  },
+  "enabledDomainsOnly": false,
+  "enabledFramesOnly": false,
+  "fillerAudio": "",
+  "fillerAudioCustom": {},
+  "filterMethod": 2,
+  "filterWordList": true,
+  "iWordAllowlist": [
+    "ankara",
+    "architektur",
+    "assassin",
+    "bokeh",
+    "bokmål",
+    "boksör",
+    "cocktail",
+    "dickens",
+    "dölleme",
+    "döllenme",
+    "dölüt",
+    "dölyatağı",
+    "fickle",
+    "fickleness",
+    "fukara",
+    "fukuoka",
+    "fukushima",
+    "göteborg",
+    "götter",
+    "göttin",
+    "göttingen",
+    "göttlich",
+    "götürmek",
+    "götze",
+    "kakadu",
+    "mishit",
+    "müsait",
+    "piçuta",
+    "pussycat",
+    "pussywillow",
+    "pustel",
+    "pusteln",
+    "pustular",
+    "pustule",
+    "pustules",
+    "scunthorpe",
+    "shiitake",
+    "shitake",
+    "shittim",
+    "sikke",
+    "sikkim",
+    "skim"
+  ],
+  "language": "en",
+  "loggingLevel": 2,
+  "muteAudio": true,
+  "muteAudioOnly": false,
+  "muteCueRequireShowing": false,
+  "muteMethod": 1,
+  "password": null,
+  "playbackFilteringOptionsPlacement": "topRight",
+  "preserveCase": true,
+  "preserveFirst": true,
+  "preserveLast": false,
+  "showCounter": true,
+  "showSubtitles": 2,
+  "showSummary": false,
+  "showUpdateNotification": false,
+  "substitutionMark": false,
+  "syncLargeKeys": true,
+  "unmuteDelay": 0,
+  "wordAllowlist": [
+    "scunthorpe",
+    "shiitake",
+    "shittim"
+  ],
+  "wordSubSeparator": ";;",
+  "wordlistId": 0,
+  "wordlists": [],
+  "wordlistsEnabled": true,
+  "words": {
+    "(?<![\\p{L}\\p{M}\\p{N}@/\\\\:]|[\\p{L}\\p{M}\\p{N}]_|[\\p{L}\\p{M}\\p{N}_]\\.)(?:(?:yedi\\s+)?(?:(?:ana|anne|baba|bac[ıiİ]|ebe|s[üu]lale|ecda[dt]|cedd|avra[dt]|z[üu]rriyet|cibilliyet|feri[sş]tah|soy|sop)(?:n|n[ıiİ]|na|ne|n[ıiİ]n|n[ıiİ]z|s[ıiİ]n[ıiİ]|s[ıiİ]na|s[ıiİ]ne|s[ıiİ]n[ıiİ]n|m[ıiİ]|m[ıiİ]z|y[ıiİ]|ya|ye|s[ıiİ]|[ıiİuü]|[ıiİuü]n|[ıiİuü]n[ıiİuü]|[ıiİuü]n[ae]|lar[ıiİ]?n?[aıiİ]?|ler[iİ]?n?[eiİ]?)?\\s+){1,2}(?:s[iİ1!*]+k(?!ke|let|lon|kim|[iİ]nt|[ıiİ]c[ıiİ])[a-zçğıöşüİ]*|sk(?:er|ey|[iİ]m|t[iİ])[a-zçğıöşüİ]*|z[iıİ1!*]+k[a-zçğıöşüİ]*|g[öo0*]+t+(?!ür|ur|ünç|unc|ebek)[a-zçğıöşüİ]*(?:\\s+(?:k[o0][yd]|s[o0]k|[çc]ak)[a-zçğıöşüİ]*)?|[@a4]+m+[ıiİ1!*]+(?:n[a-zçğıöşüİ]*|(?![\\p{L}\\p{M}]))(?:\\s+(?:k[o0][yd]|s[o0]k|[çc]ak)[a-zçğıöşüİ]*)?|k[o0]y?(?:ay[ıiİ]m|[ıiİ]m|[uü]m|ar[ıiİ]m|du[ğg]?um)[a-zçğıöşüİ]*|s[o0]k(?:ay[ıiİ]m|[ıiİ]m|[uü]m|ar[ıiİ]m|tu[ğg]?um)[a-zçğıöşüİ]*|[çc]ak(?:ay[ıiİ]m|ar[ıiİ]m|t[ıiİ][ğg][ıiİ]m)[a-zçğıöşüİ]*|sat(?:ay[ıiİ]m|ar[ıiİ]m|t[ıiİ][ğg][ıiİ]m)[a-zçğıöşüİ]*|(?:a[ğg]z[ıiİ]na\\s+)?s[ıiİ1!*]+[çc](?:ay[ıiİ]m|ar[ıiİ]m|t[ıiİ][ğg][ıiİ]m)[a-zçğıöşüİ]*)(?:[ \\t]+(?:[cç][o0][cç][uü][ğgklr][a-zçğıöşüİ]*|evla[dt][a-zçğıöşüİ]*|d[öo]l[a-zçğıöşüİ]*))?|(?:anan[ıiİ]|an[ae]n[ıiİ]?|bac[ıiİ]n[ıiİ]|ebeni|avrad[ıiİ]n[ıiİ]|kar[ıiİ]n[ıiİ]|s[üu]laleni)(?:s[iİ1!*]+k(?:er|ey|t|[iİ]m)|koy(?:ay[ıiİ]m|[ıiİ]m|du)|sok(?:ay[ıiİ]m|[ıiİ]m|tu))[a-zçğıöşüİ]*(?:[ \\t]+(?:[cç][o0][cç][uü][ğgklr][a-zçğıöşüİ]*|evla[dt][a-zçğıöşüİ]*|d[öo]l[a-zçğıöşüİ]*))?|(?:a[ğg]z[ıiİ]na\\s+s[ıiİ1!*]+[çc][a-zçğıöşüİ]*|sok(?:ar[ıiİ]m|ay[ıiİ]m|tu[ğg]umun)[a-zçğıöşüİ]*|s[ıiİ1!*]+[çc](?:ar[ıiİ]m|ay[ıiİ]m|t[ıiİ][ğg][ıiİ]m)[a-zçğıöşüİ]*|koy?du(?:[ğg]?u)?mun[a-zçğıöşüİ]*|koy?du[ğg]um[a-zçğıöşüİ]*|[çc]akt[ıiİ][ğg][ıiİ]m[ıiİ]n[a-zçğıöşüİ]*)(?:[ \\t]+(?:[cç][o0][cç][uü][ğgklr][a-zçğıöşüİ]*|evla[dt][a-zçğıöşüİ]*|d[öo]l[a-zçğıöşüİ]*))?|[a4â]+[._*-]?m+[._*-]?(?:ın(?:a|dan|ı|da|ıza|ızdan|ızı|ızda)|ı[._*-]?n[._*-]?(?:a|dan|nı|da))(?:\\s*(?:k[o0][yd]|s[o0]k|[çc]ak)[a-zçğıöşüİ]*(?:[ \\t]+(?:[cç][o0][cç][uü][ğgklr][a-zçğıöşüİ]*|evla[dt][a-zçğıöşüİ]*|d[öo]l[a-zçğıöşüİ]*))?)?|[a4â]+m+(?:[iİ]na|[iİ]ndan|[iİ]n[iİ]|[iİ]nda)(?:(?<=(?:anan[ıiİ]n|sen[iİ]n|onun|bunun|ebes[iİ]n[iİ]n|bac[ıiİ]n[ıiİ]n)\\s+[a4â]+m+(?:[iİ]na|[iİ]ndan|[iİ]n[iİ]|[iİ]nda))|\\s*(?:k[o0][yd]|s[o0]k|[çc]ak|g[iİ]t)[a-zçğıöşüİ]*(?:[ \\t]+(?:[cç][o0][cç][uü][ğgklr][a-zçğıöşüİ]*|evla[dt][a-zçğıöşüİ]*|d[öo]l[a-zçğıöşüİ]*))?)|[a4]+m+(?:[ıiİ]n[aı]?)?k[o0](?:y|du)[a-zçğıöşüİ]*|[a4]+[._*-]?m+[._*-]?[cç]+[._-]?(?:[ıiİ1!*u]+|[._*-])[._-]?[kğg]+[a-zçğıöşüİ]*|[a4]+[._*-]?m+[._*-]?(?:k+|q+)(?:'[a-zçğıöşüİ]{1,4})?|[a4][ \\t._*/-]+m[ \\t._*/-]+(?:k|q)(?:'[a-zçğıöşüİ]{1,4})?|[a4]+[._*-]?q+(?<!\\(aq(?=\\.?\\)))(?:'[a-zçğıöşüİ]{1,4})?|[o0]+[._*-]?r+[._*-]?[o0u]+[._*-]?[s$]+[._*-]?[bp]+[._*-]?[uüv]+[a-zçğıöşüİ]*(?:\\s+(?:[cç][o0][cç][uü][ğgklr][a-zçğıöşüİ]*|evla[dt][a-zçğıöşüİ]*|d[öo]l[a-zçğıöşüİ]*|k[uü]r[uü](?:s[uü]|lar[ıiİ])[a-zçğıöşüİ]*))?|[o0][ \\t._*-]+r[ \\t._*-]+[o0u][ \\t._*-]+[s$][ \\t._*-]+[bp][ \\t._*-]+[uüv][a-zçğıöşüİ]*|o[._*-]?ç+(?:lar[a-zçğıöşüİ]*|ler[a-zçğıöşüİ]*|un|ün|ocu[ğgk][a-zçğıöşüİ]*|\\s+kurusu)?|o[ \\t._*/-]+ç|o(?:clar[a-zçğıöşüİ]*|cler[iİ][a-zçğıöşüİ]*|cocu[ğgk][a-zçğıöşüİ]*)|p+[._-]?[iıİ1!*]+[._-]?ç+(?!uta)[a-zçğıöşüİ]*(?:\\s+(?:kuru(?:su|lar[ıiİ])|evla[dt][a-zçğıöşüİ]*|[cç][o0][cç][uü][ğgklr][a-zçğıöşüİ]*))?|p[ \\t._*/-]+[iıİ1!][ \\t._*/-]+ç|p+[iıİ1!*]+c(?:[iİ]n|ler[a-zçğıöşüİ]*|l[iİ]k[a-zçğıöşüİ]*|t[iİ]r[a-zçğıöşüİ]*|\\s+(?:kuru(?:su|lar[ıiİ])|evla[dt][a-zçğıöşüİ]*|cocu[ğgk][a-zçğıöşüİ]*))|p[iİ]c(?<=(?:sen[iİ]|ulan|amk|aq|orospu|[sş]erefs[iİ]z|o|bu|lan)\\s+p[iİ]c)|b+[._*-]?(?:[o0]{3,}|[o0])[._*-]?k+(?:(?:un|unu|una|unda|undan|ta|tan|lu|luk|lar[a-zçğıöşüİ]*|tanl[ıiİ]k|lama[a-zçğıöşüİ]*|lad[ıiİ][a-zçğıöşüİ]*|lay[a-zçğıöşüİ]*|çu[a-zçğıöşüİ]*|um|umuz|unuz|tur|mu[sş]|sun|umsu|p[üu]s[üu]r)|a(?=\\s+(?:sar|yara|bat|git))|u(?!\\s+(?:no|wa|ga|wo|o|dake|tachi|ra)(?![\\p{L}\\p{M}]))|(?!\\s+choy(?![\\p{L}\\p{M}])))|d+[._*-]?[ö0]+[._*-]?l(?!len|leme|le[yd]|üt|yata[ğg])(?:ü|ün|ünü|ünden|üne|ler[iıİ]?n?[eiİ]?|e|üm|ümüz|süz|ümsü)?(?:\\s+[iİ]sraf[ıiİ][a-zçğıöşüİ]*)?|dol\\s+[iİ]sraf[ıiİ][a-zçğıöşüİ]*)(?![\\p{L}\\p{M}\\p{N}/\\\\]|_[\\p{L}\\p{M}\\p{N}]|\\.(?:com|org|net|io|dev|edu|gov|tr|de|uk|co|app|gg|me|tv|js|ts|py|png|jpe?g|gif|svg|webp|pdf|html|css|json)(?![\\p{L}\\p{M}\\p{N}]))": {
+      "case": 0,
+      "lists": [],
+      "matchMethod": 3,
+      "repeat": 0,
+      "separators": 0,
+      "sub": ""
+    },
+    "(?<![\\p{L}\\p{M}\\p{N}@/\\\\:]|[\\p{L}\\p{M}\\p{N}]_|[\\p{L}\\p{M}\\p{N}_]\\.)(?:(?:(?:ha)?s+[._-]?[iİ1!*]*[._-]?k+[._*-]?t+[._-]?[iİ1!*]+[._-]?r+[a-zçğıöşüİ]*(?:\\s+g[iİ]t[a-zçğıöşüİ]*)?|s[ \\t._*/-]+[iİ1!][ \\t._*/-]+k[ \\t._*/-]+t[ \\t._*/-]+[iİ1!][ \\t._*/-]+r(?:[ \\t._*/-]+g(?:[ \\t._*/-]+)?[iİ](?:[ \\t._*/-]+)?t)?[a-zçğıöşüİ]*|s[ \\t._*-]+k[ \\t._*-]+m|s+[._-]?[iİ1!*]+[._-]?t[._*-]?t+[._-]?[iİ1!*]+[._-]?r+[a-zçğıöşüİ]*(?:\\s+g[iİ]t[a-zçğıöşüİ]*)?|s+[._-]?[iİ1!*]+[._-]?k(?!ke|let|lon|kim|[iİ]nt|[ıiİ]c[ıiİ])k*(?:(?:er|ec|ey|t|[iİ][kmpnly]|m[ieİ]|s[ieİ]|[iİ][şs]|t[iİ]r|t[iİ][ğg]|tü|ten|ko|kafal[ıiİ]|k[ıiİ]r[ıiİ][ğg][ıiİ]|bey[iİ]nl[iİ])[a-zçğıöşüİ]*|[iİ](?![a-zçğıöşüİ])|\\s+(?:kafal[ıiİ]|k[ıiİ]r[ıiİ][ğg][ıiİ]|bey[iİ]nl[iİ])[a-zçğıöşüİ]*)?|s+[._*-]?k+(?:er(?:[iİ]m|s[iİ]n|[iİ]z|ler)|erm|ecem|cem|ey[iİ]m|y[iİ]m|[iİ]{2}m|[iİ]k|[iİ]me|mek|s[iİ]n|sn|sz|t[iİ][ğg]?[iİ]m|tr+)[a-zçğıöşüİ]*|z+[._-]?[iıİ1!*]+[._-]?k+(?:er|ey|[iİ]m|t[iİ]|[iİ]k|[iİ][şs]|t[iİ]r)[a-zçğıöşüİ]*)(?:[ \\t]+(?:[cç][o0][cç][uü][ğgklr][a-zçğıöşüİ]*|evla[dt][a-zçğıöşüİ]*|d[öo]l[a-zçğıöşüİ]*))?|g+[._*-]?ö+[._*-]?t(?!ür|ur|ünç|unc|ebek|eborg|ze|ter|tin|tlich|tingen)(?:(?:ün|üm|ü|e|te|ten|ler|lü|süz|çü|oş|osh|lek|elek|veren|k[ıiİ]l[ıiİ]|del[iİ][ğg]|o[ğg]lan|lale)[a-zçğıöşüİ]*|\\s+(?:veren|lale[a-zçğıöşüİ]*|del[iİ][ğg][a-zçğıöşüİ]*|o[ğg]lan[a-zçğıöşüİ]*|k[ıiİ]l[ıiİ]|k[o0][yd][a-zçğıöşüİ]*|s[o0]k[a-zçğıöşüİ]*))?|g+[._-]?[0*]+[._-]?t+[a-zçğıöşüİ]*|g+o+t(?:(?:veren|lek|elek|osh|o[sş]|lale[a-zçğıöşüİ]*|del[iİ][ğg][a-zçğıöşüİ]*|o[ğg]lan[a-zçğıöşüİ]*|[üu]ne|[üu]n[üu]|[üu]nden|[üu]ndek[iİ]|ten(?=\\s+(?:ver|ye|y[iİ]|s[iİ]k|g[iİ]r|[çc][ıiİ]k|s[o0]k))|ler|ler[iİ]|[üu]m|[üu]n|k[ıiİ]l[ıiİ])(?:\\s+(?:k[o0][yd]|s[o0]k)[a-zçğıöşüİ]*)?|\\s+(?:veren|lale[a-zçğıöşüİ]*|del[iİ][ğg][a-zçğıöşüİ]*|o[ğg]lan[a-zçğıöşüİ]*|k[ıiİ]l[ıiİ]))|g+t+(?:veren|lek|elek|nde|nden|ne|ten)[a-zçğıöşüİ]*|(?:dal\\s*)?y+[._*-]?[a@4]+[._*-]?r(?:[._*-]?r+[._*-]?[a@4]*[._*-]?[kğgm]+|[._*-]?[a@4]+[._*-]?[kğg]+)[a-zçğıöşüİ]*|(?:dal\\s*)?[td]+[._*-]?[a@4]+[._*-]?[sş$]{1,4}(?:[._*-][sş$]{1,3})?[._*-]?[a@4]+[._*-]?[kğg]+[a-zçğıöşüİ]*|(?:p+[._*-]?[e3]+[._*-]?z+[._*-]?[e3]+[._*-]?v+[._*-]?[e3]+[._*-]?n+[._*-]?[gk]+|[gk]+[._*-]?[a@4]+[._*-]?v+[._*-]?[a@4]+[._*-]?[dt]+|k+[._*-]?[a@4]+[._*-]?n+[._*-]?c+[._-]?[ıiİ1!*]+[._-]?[kğg]+|k+[._*-]?[a@4]+[._*-]?h+[._*-]?p+[._*-]?[e3]+|k+[._*-]?[a@4]+[._*-]?l+[._*-]?t+[._*-]?[a@4]+[._*-]?[kğg]+|k+[._*-]?[e3]+[._*-]?v+[._*-]?[a@4]+[._*-]?[sş$]+[._*-]?[e3]+|f+[._*-]?[a@4]+[._*-]?h+[._-]?[iıİ1!*]+[._-]?[sş$]+[._*-]?[e3]+|s+[üu]rt[üu]k|y+[._*-]?[a@4]+[._*-]?v+[._*-]?[sş$]+[._*-]?[a@4]+[._*-]?[kğg]+)[a-zçğıöşüİ]*(?:[ \\t]+(?:[cç][o0][cç][uü][ğgklr][a-zçğıöşüİ]*|evla[dt][a-zçğıöşüİ]*|d[öo]l[a-zçğıöşüİ]*))?|k+[._*-]?[a@4]+[._*-]?[ş$]+[._*-]?[a@4]+[._*-]?r+(?<!(?:esk[iİ]|taze|rende(?:lenm[iİ][sş])?|d[iİ]l[iİ]m|d[iİ]l[iİ]ml[iİ]|köy|kars|trakya|tost|sucuklu|er[iİ]m[iİ][sş]|er[iİ]tme|ya[ğg]l[ıiİ]|gr|gram|kg|k[iİ]lo)\\s+kaşar)(?!l[ıiİ](?![kğg])|\\s+(?:peyn[iİ]r|tost|p[iİ]de|börek|po[ğg]a[çc]a|sucuk|ekmek|sandv[iİ][çc]|p[iİ]zza|omlet|menemen|sos|er[iİ]me|d[iİ]l[iİ]m|gr(?![\\p{L}\\p{M}])|gram|kg(?![\\p{L}\\p{M}])|k[iİ]lo))[a-zçğıöşüİ]*|(?:[iıİ1!*]{1,6}[._-]?[bp]+[._*-]?n+[._*-]?[e3]+|p+[._*-]?[uü]+[._*-]?ş+[._*-]?t+|p+u+s+t+(?:lar|luk|un|sun)|(?<!\\b(?:der|die|das|den|dem|ein|eine|mal|und|the|a|an|is|was|are|with|from|of)\\s+)p+u+s+t+(?![\\p{L}\\p{M}])(?!\\s+(?:mal|die|den|das|auf|aus|on|in|of|and|or)\\b)|godoş+|totoş+|o[ğg]lanc[ıiİ]|l[iİ]boş+|s+[a@4]+k+s+[o0]+c+u+)[a-zçğıöşüİ]*|s+[a@4]+k+s+[o0]+(?:y[au]|yu|da|dan|lar[a-zçğıöşüİ]*)?|otuzb[iİ]r(?![iİ]nc[iİ])[a-zçğıöşüİ]*|s[ıiİ1!*]+[çc](?:(?:t[ıiİuü]|acak|m[ıiİ][sş]|ıyor|ar[ıiİ]?|ay[ıiİ]m|ma[kys]?)[a-zçğıöşüİ]*)?|(?:g[._*-]?[e3][._*-]?r[._*-]?[iıİ1!][._*-]?\\s*z[._*-]?[e3][._*-]?k[._*-]?[aâ@4][._*-]?l[._*-]?[ıiİ]|[a4]+[._*-]?p+[._*-]?t+[._*-]?[a@4]+[._*-]?l+|s+[._*-]?[a@4]+[._*-]?l+[._*-]?[a@4]+[._*-]?k+|ahmak|dangalak|mankafa|at\\s?kafas[ıiİ]|bey[iİ]ns[iİ]z|embes[iİ]l|[sş]erefs[iİ]z|c[iİ]b[iİ]ll?[iıİ]yets[iİ]z|veled[\\s._-]*[iİ]?[\\s._-]*z[iİ]na|[iİ]to[ğg]lu\\s+[iİ]t|hays[iİ]yets[iİ]z|namussuz)[a-zçğıöşüİ]*)(?![\\p{L}\\p{M}\\p{N}/\\\\]|_[\\p{L}\\p{M}\\p{N}]|\\.(?:com|org|net|io|dev|edu|gov|tr|de|uk|co|app|gg|me|tv|js|ts|py|png|jpe?g|gif|svg|webp|pdf|html|css|json)(?![\\p{L}\\p{M}\\p{N}]))": {
+      "case": 0,
+      "lists": [],
+      "matchMethod": 3,
+      "repeat": 0,
+      "separators": 0,
+      "sub": ""
+    },
+    "(?<![\\p{L}\\p{M}\\p{N}@/\\\\:]|[\\p{L}\\p{M}\\p{N}]_|[\\p{L}\\p{M}\\p{N}_]\\.)(?:[a4ä]+[._*-]?r+[._*-]?s+[._*-]?c+[._*-]?h+(?:e|es|en|frei(?:e|en|er|es|em)?|[._-]?(?:l[o0]ch[a-zäöüß]*|l[öo0]e?cher[a-zäöüß]*|geige[n]?|gesicht(?:er|ern|s)?|kriecher[n]?|fick[a-zäöüß]*|treten[a-zäöüß]*|karte|krampe[n]?))?|(?:ober|voll|super|mega|riesen|haupt)[a4ä]+[._*-]?r+[._*-]?s+[._*-]?c+[._*-]?h+(?:l[o0]ch[a-zäöüß]*|l[öo0]e?cher[a-zäöüß]*)|a[ \\t/_-]+r[ \\t/_-]+s[ \\t/_-]+c[ \\t/_-]+h[ \\t/_-]+l[ \\t/_-]+o[ \\t/_-]+c[ \\t/_-]+h|ver[a@4]+rsch[a-zäöüß]*|(?:mutter|kopf|ab|ver)?f+[._-]?[i1!*]+[._-]?c+[._*-]?k+(?!le(?:ness|r|st)?(?![\\p{L}\\p{M}]))[a-zäöüß]*|(?:kopf|ab)?gef+[i1!*]+ckt[a-zäöüß]*|abgef+u+c+k+t+[a-zäöüß]*|s+[._*-]?c+[._*-]?h+[._*-]?[e3]+[._*-]?[i1!]+[._*-]?(?:[ßβ]+|[s$]{2,})[a-zäöüß]*|(?:be|ge|an|ver)sch[i1!]+(?:[ßβ]+|[s$]{2,})[a-zäöüß]*|huren(?:sohn[a-zäöüß]*|s[öo]e?hn[a-zäöüß]*|tochter|t[öo]chter[n]?|bock|kind[a-zäöüß]*)?|hundes(?:ohn[a-zäöüß]*|[öo]hn[a-zäöüß]*)|hure|nutten?|f+[._*-]?[o0]+[._*-]?t+[._*-]?z+[._*-]?[e3]+n?|schlamp(?:en?|ig[a-zäöüß]*)|mist(?:st[üu]ck|kerl|vieh)[a-zäöüß]*|drecks(?:s?au|s?äue|s?ack|s?äcke|kerle?|köter|pinto|loch|laden|pack|schweine?|fotzen?|huren?|s?t[üu]ck[a-zäöüß]*)|schweinehund[a-zäöüß]*|sauhund[a-zäöüß]*|sackgesicht[a-zäöüß]*|hackfresse[n]?|schwanzlutscher[a-zäöüß]*|schlappschwanz[a-zäöüß]*|pimmel[ns]?|(?:ab|fertig|flach|rum|voll|ein|ge|ver)?w+[._-]?[i1!*]+[._-]?c+[._*-]?h+[._*-]?s+[a-zäöüß]*|(?:ver|an|be)p+[._-]?[i1!*]+[._-]?s[._*-]?s+(?:en|t|te|ten)?|p+[._-]?[i1!*]+[._-]?s[._*-]?s+(?:ern?|en|t|nelken?)|vollidiot[a-zäöüß]*|dummk[oö]pf[a-zäöüß]*|(?:ver|be|ge)?k+[._*-]?[a@4]+[._*-]?c+[._*-]?k+(?:e|en|t|te|er|bratzen?|haufen|stift|wurst|schei(?:[ßβ]+|[s$]{2,})e?)?|hirnkacke[n]?|kackcity|spast(?:i|is|en|ikern?)?|missgeburt(?:en)?|kanak(?:e|en)|schwuchtel[a-zäöüß]*)(?![\\p{L}\\p{M}\\p{N}/\\\\]|_[\\p{L}\\p{M}\\p{N}]|\\.(?:com|org|net|io|dev|edu|gov|tr|de|uk|co|app|gg|me|tv|js|ts|py|png|jpe?g|gif|svg|webp|pdf|html|css|json)(?![\\p{L}\\p{M}\\p{N}]))": {
+      "case": 0,
+      "lists": [],
+      "matchMethod": 3,
+      "repeat": 0,
+      "separators": 0,
+      "sub": ""
+    },
+    "(?<![\\p{L}ğ\\p{M}\\p{N}@/\\\\:]|[\\p{L}\\p{M}\\p{N}]_|[\\p{L}\\p{M}\\p{N}_]\\.)(?:(?:m[o0]th[e3]r|cluster|mind|bum|dumb|rat|tit|face|skull|finger|butt)[._-]?f+[u*v@0]+c?k+[a-z]*|(?:f+|ph+)[._-]?[u*v@0y]+[._-]?[cx]+k+[a-z]*|f+[._*-]?c+[._*-]?k+(?:s|ed|er|ers|ing|in|t|n|off|head[s]?|face[s]?|tard[s]?)?|f+[._-]?[u*v@0]+[._-]?k+(?:s|ed|er|ers|ing|in|t|n|off|head[s]?|face[s]?|tard[s]?)?|f+[u*v@0]+c{2}b[o0][i1]s?|f[*#]{1,3}k(?:s|ed|er|ers|ing|in)?|f[ \\t._*/-]+u[ \\t._*/-]+c[ \\t._*/-]+k(?:[ \\t._*/-]+i[ \\t._*/-]+n[ \\t._*/-]+g|[ \\t._*/-]+e[ \\t._*/-]+[dr]|[ \\t._*/-]+(?:ing|er|ed|s)|ing|er|ed|s)?|m[o0]f[o0]s?|s[._-]?t[._-]?f[._-]?u|g[._-]?t[._-]?f[._-]?o|l[._-]?m[._-]?f[._-]?a[._-]?o|omfg|m[ \\t]+o[ \\t]+t[ \\t]+h[ \\t]+e[ \\t]+r[ \\t]+f[ \\t]+u[ \\t]+c[ \\t]+k(?:[ \\t]+e[ \\t]+r)?|(?:bull|horse|dip|bat|ape|slap|dog|chicken|jack|cat|gob)[._-]?s+h+[i1!*]+t+(?:s|ty|tier|tiest|ting|ted|ter|ters|es?|head[s]?|hole[s]?|show[s]?|storm[s]?|post[a-z]*)?|s+[._-]?(?:h+[._-]?[i1!*]+|\\*[._-]?[i1!]+)[._-]?t+(?:s|ty|tier|tiest|ting|ted|ter|ters|es?|head[s]?|hole[s]?|face[s]?|bag[s]?|show[s]?|storm[s]?|post[a-z]*|stain[s]?|load[s]?|ton[s]?|less|box(?:es)?|bird[s]?|brick[s]?|talk[a-z]*|list[s]?|house[s]?|faced|can[s]?|kick[a-z]*|heel[s]?|stick[s]?|sburgh)?|s+h+y+t+(?:s|t|ty|head[s]?|hole[s]?|show[s]?|box(?:es)?)?|s[ \\t._*/-]+h[ \\t._*/-]+i[ \\t._*/-]+t(?:[ \\t._*/-]+t[ \\t._*/-]+y|[ \\t._*/-]+(?:ty|ting|head)|ty|ting|head)?|b[ \\t._*/-]+u[ \\t._*/-]+l[ \\t._*/-]+l[ \\t._*/-]+s[ \\t._*/-]+h[ \\t._*/-]+i[ \\t._*/-]+t|[a4@]+[._-]?[s$*][._-]?[s$*]+[._-]?(?:h+[._-]?[o0*]+[._*-]?l+[._*-]?[e3]+s?|hats?|wipes?|clowns?|faces?|lickers?|kissers?|bags?|munch(?:es|ers?)?|heads?|wads?|pirates?|bandits?)|[a4]+[._-]?[s$*][._-]?[s$*]+(?:es)?(?<!(?:herz|pik|karo|kreuz|ein|das|sein|ihr)[\\s-]+ass)(?<!\\b(?:des|eines)\\s+asses)(?<!(?<!\\.)\\.ass)(?!\\s+im\\s+ärmel)|(?:butt|bum)[._-]?h[o0*]les?|a-?h[o0*]le[s]?|(?:dumb|fat|jack|smart|bad|lazy|tight|dead|head|bitch|punk|ugly|candy|cheap|hard)[._-]?[a4]+[s$*]{2,}(?:es)?|[a4]+[._*-]?r+[._*-]?s+[._*-]?e+(?:s|[._-]?(?:h[o0]les?|hats?|wipes?|lickers?))?|a[ \\t._*/-]+s[ \\t._*/-]+s[ \\t._*/-]+h[ \\t._*/-]+o[ \\t._*/-]+l[ \\t._*/-]+e(?:[ \\t._*/-]+s|s)?|(?:sons?\\s+of\\s+(?:a\\s+)?|sonuva[._-]?|sum[._-]?)?b+[._-]?[i1!*]+[._-]?(?:t|[ao]t?)[._*-]?c+[._*-]?h+(?:es|ed|ing|y|ier|iest|ez|ass(?:es)?|slaps?|made)?|b[ \\t._*/-]+i[ \\t._*/-]+t[ \\t._*/-]+c[ \\t._*/-]+h(?:es|ing|y)?|c+[o0*]+c+k+[._-]?(?:suck|head|bite|gobbl|wombl|block)[a-z]*|c+[._-]?[o0*]+c+[._-]?k+ed(?=\\s+up\\b)|c+[._-]?[o0*]+[._-]?c+[._*-]?k+s?(?!(?:tail|pit|roach|ade|atiel|atoo|atrice|alorum|fighter|le|crow|-a-doodle))|c+[._-]?[u*v0]+[._-]?n+[._*-]?t+(?:s|y|ish|faces?|lick[a-z]*|bags?|flaps?|hairs?)?|c[ \\t._*/-]+u[ \\t._*/-]+n[ \\t._*/-]+t(?:s|y)?)(?![\\p{L}\\p{M}\\p{N}/\\\\]|_[\\p{L}\\p{M}\\p{N}]|\\.(?:com|org|net|io|dev|edu|gov|tr|de|uk|co|app|gg|me|tv|js|ts|py|png|jpe?g|gif|svg|webp|pdf|html|css|json)(?![\\p{L}\\p{M}\\p{N}]))": {
+      "case": 0,
+      "lists": [],
+      "matchMethod": 3,
+      "repeat": 0,
+      "separators": 0,
+      "sub": ""
+    },
+    "(?<![\\p{L}ğ\\p{M}\\p{N}@/\\\\:]|[\\p{L}\\p{M}\\p{N}]_|[\\p{L}\\p{M}\\p{N}_]\\.)(?:d+[._-]?[i1!*]+[._-]?c+[._*-]?k+(?<!moby[-\\s]dick)(?<!(?:durch|ziemlich|etwas|recht|ganz|richtig|sehr|zu|überhaupt|echt|schön|arg|viel\\s+zu|nicht\\s+so)\\s+dick)(?!\\s+(?:und\\s+(?:dünn|rund|fett)|aufgetragen|auftragen|eingepackt|belegt|bestrichen|verpackt|genug|ist(?![\\p{L}\\p{M}])|war(?![\\p{L}\\p{M}])|sein(?![\\p{L}\\p{M}])|werden(?![\\p{L}\\p{M}])|gemacht))(?:s|ed|ing|heads?|wads?|[ \\t]*less|bags?|faces?|weeds?|cheese|rid[a-z]*|suck[a-z]*)?|p+r+[i1!*]+c+k+s?(?!ly|le)|bellends?|w[a@4]+nk(?:ers?|ing|ed|s|stains?)?|b[o0]ll[o0]cks|bugger(?:s|ed|ing)?|tossers?|kn[o0]b(?:heads?|ends?)|p+[._-]?(?:[u*v@0]+[._-]?[s$][._-]?[s$]+|[uv@0]+[._-]?[s$*][._-]?[s$*]+)[._-]?(?:y|ies|[e3i1]+)(?:s|es|ing|lips|lick[a-z]*|whip[a-z]*)?(?!cat|willow)|(?:cum[._-]?)?s+[._*-]?l+[._-]?[u*v0]+[._-]?t+(?:s|ty|tier|tiest|bags?)?|w+[._*-]?h+[._-]?[o0*]+[._-]?r+(?:[e3]+(?:s|d|houses?|bags?)?|ing)|sk[a@4]+nk(?:s|y)?|cum(?:shot[s]?|ming|bag[s]?|dump(?:sters?)?)|(?<!\\b(?:summa|magna|bene)\\s+)cum(?![-\\s]+(?:laude|grano|dividend|rights?|warrants?|coupons?|bonus(?:es)?|interest|distributions?|tempore|hoc|all|div|cap)\\b)|blowjob[s]?|dildo(?:e?s)?|boner[s]?|testicle[s]?|jizz(?:bag[s]?|ed|ing|m)?|(?:jack|jerk)(?:off[s]?|ing\\s+off)|scumbag[s]?|t+[._-]?[i1!*]+[._-]?t(?:[s$*]+|t+(?:[i1!]+[e3]+[s$*]+|y+))|b+[o0]{2,}b+(?:s|ies?|y(?<!blue-footed\\s+booby)(?!\\s*-?\\s*trap))?|t+[._*-]?w+[._-]?[a@4*]+[._-]?t+(?:s|waffles?|faces?)?|n+[._-]?[i1!*]+[._-]?g[._*-]?g+[._*-]?[e3@a4]+[rz]*s?|f+[a@4]+gg+[o0]+t+s?|(?<!\\b(?:smok(?:e[sd]?|ing)|light(?:ing|ed)?|bum(?:m(?:ed|ing))?|roll(?:ed|ing)?|puff(?:ed|ing)?|pack(?:et)?\\s+of|have|having|grab|need|want)\\s+(?:a\\s+)?)f+[a@4]+g+(?:s|gy)?(?!\\s+(?:break|end|butt|ash|packet|pack|smoke|paper)\\b)|b+[._-]?[a@4*]+[._-]?s+[._*-]?t+[._-]?[a@4*]+[._-]?r+[._*-]?d+s?|d[o0]uche(?:y|s|bags?|canoes?|nozzles?)?|(?:re|lib)t[a@4]+rd(?:s|ed)?|(?:g[o0]d[._-]?)?d+[._-]?[a@4*]+[._-]?m+(?:n+(?:s|ed|it|ing)?|m+it+)|p+[._-]?[i1!*]+[._-]?s[._*-]?s+(?:es|ed|ing|ers?|off|heads?|flaps?)?|w[._-]?t[._-]?f|(?:[fsbcda]\\*{3,}[a-z]*|f\\*{2}k[a-z]*|s\\*{2}t[a-z]*|sh\\*{2}[a-z]*|b\\*{2,3}(?:ch|h)[a-z]*|c\\*{2}[tk][a-z]*|d\\*{2}[kn][a-z]*|a\\*{1,2}shole[s]?|a\\*{2}hole[s]?|p\\*{2,3}y|m[*#]{3,6}f[*#]{3,7}[a-z]*))(?![\\p{L}\\p{M}\\p{N}/\\\\]|_[\\p{L}\\p{M}\\p{N}]|\\.(?:com|org|net|io|dev|edu|gov|tr|de|uk|co|app|gg|me|tv|js|ts|py|png|jpe?g|gif|svg|webp|pdf|html|css|json)(?![\\p{L}\\p{M}\\p{N}]))": {
+      "case": 0,
+      "lists": [],
+      "matchMethod": 3,
+      "repeat": 0,
+      "separators": 0,
+      "sub": ""
+    },
+    "\\[\\s*_+\\s*\\](?![\\p{L}ğ\\p{M}])": {
+      "case": 0,
+      "lists": [],
+      "matchMethod": 3,
+      "repeat": 0,
+      "separators": 0,
+      "sub": ""
+    }
+  }
+}

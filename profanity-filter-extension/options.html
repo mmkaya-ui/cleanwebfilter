@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="options_page_title">CleanWeb — Ayarlar</title>
+  <link rel="stylesheet" href="m3-tokens.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="options-shell">
+    <!-- Top App Bar -->
+    <header class="app-bar">
+      <div class="brand">
+        <div class="brand-emblem" aria-hidden="true">
+          <svg class="brand-scallop" viewBox="0 0 48 48">
+            <path d="M24 2c2.8 0 4.5 3.1 7.1 4.2 2.6 1.1 6 .2 8 2.2s1.1 5.4 2.2 8C42.4 19 45.5 20.7 45.5 23.5S42.4 28 41.3 30.6c-1.1 2.6-.2 6-2.2 8s-5.4 1.1-8 2.2C28.5 41.9 26.8 45 24 45s-4.5-3.1-7.1-4.2c-2.6-1.1-6-.2-8-2.2s-1.1-5.4-2.2-8C5.6 28 2.5 26.3 2.5 23.5S5.6 19 6.7 16.4c1.1-2.6.2-6 2.2-8s5.4-1.1 8-2.2C19.5 5.1 21.2 2 24 2z"/>
+          </svg>
+          <svg class="brand-shield" viewBox="0 0 24 24"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-1.06 13.54L7.4 12l1.41-1.41 2.12 2.12 4.24-4.24 1.41 1.41-5.64 5.66z"/></svg>
+        </div>
+        <div class="brand-copy">
+          <h1 class="headline" data-i18n="options_header_title">CleanWeb Ayarları</h1>
+          <p class="subtitle" data-i18n="options_header_sub">Metin filtresi, video ses zamanlaması ve alan adı muafiyetleri</p>
+        </div>
+      </div>
+
+      <div class="app-bar-actions">
+        <div class="m3-btn-group compact" role="radiogroup" aria-label="Dil seçimi" data-i18n-aria-label="aria_lang_group" id="langGroup">
+          <button type="button" class="m3-seg-btn" data-lang="tr" role="radio" aria-checked="true">TR</button>
+          <button type="button" class="m3-seg-btn" data-lang="en" role="radio" aria-checked="false">EN</button>
+          <button type="button" class="m3-seg-btn" data-lang="de" role="radio" aria-checked="false">DE</button>
+        </div>
+        <button id="openManualBtn" class="m3-btn m3-btn-tonal" type="button">
+          <svg class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 18H7c-.55 0-1-.45-1-1V5c0-.55.45-1 1-1h2v7l2.5-1.5L14 11V4h3c.55 0 1 .45 1 1v14c0 .55-.45 1-1 1z"/></svg>
+          <span data-i18n="btn_user_manual">Kılavuz</span>
+        </button>
+        <button id="saveTopBtn" class="m3-btn m3-btn-filled" type="button">
+          <svg class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+          <span data-i18n="btn_save_changes">Kaydet</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Settings Sections -->
+    <main class="options-main">
+      <!-- Section 1: Text Filtering -->
+      <section class="settings-section">
+        <h2 class="m3-section-label" data-i18n="sec1_title">Filtreleme</h2>
+        <div class="m3-list-group">
+          <div class="m3-list-item responsive-row">
+            <div class="m3-item-text">
+              <span class="m3-item-title" data-i18n="sec1_mode_label">Filtreleme modu</span>
+              <span class="m3-item-supporting" data-i18n="sec1_mode_sub">Algılanan kelimelerin sayfada nasıl gizleneceği</span>
+              <div class="preview-strip">
+                <span class="preview-label" data-i18n="sec1_preview_label">Önizleme</span>
+                <code id="modePreviewText" class="preview-code">“Bu cümle tertemiz görünür.”</code>
+              </div>
+            </div>
+            <div class="m3-btn-group" role="radiogroup" aria-label="Filtreleme modu" data-i18n-aria-label="aria_filter_mode_group" id="optFilterModeGroup">
+              <button type="button" class="m3-seg-btn" data-mode="remove" role="radio" aria-checked="false">
+                <svg class="seg-check" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span data-i18n="mode_remove_short">Temizle</span>
+              </button>
+              <button type="button" class="m3-seg-btn" data-mode="censor" role="radio" aria-checked="false">
+                <svg class="seg-check" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span data-i18n="mode_censor_short">Sansürle</span>
+              </button>
+              <button type="button" class="m3-seg-btn" data-mode="substitute" role="radio" aria-checked="true">
+                <svg class="seg-check" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span data-i18n="mode_substitute_short">Değiştir</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="m3-list-item" id="optPreserveFirstContainer" hidden>
+            <div class="m3-item-text">
+              <span class="m3-item-title" data-i18n="sec1_preserve_label">İlk harfi koru</span>
+              <span class="m3-item-supporting" data-i18n="sec1_preserve_sub">Sansür modunda baş harfi görünür bırakır (örn. s***)</span>
+            </div>
+            <label class="m3-switch" aria-label="İlk harfi koru" data-i18n-aria-label="aria_preserve_first">
+              <input type="checkbox" id="optPreserveFirst">
+              <span class="m3-switch-track">
+                <span class="m3-switch-thumb">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                </span>
+              </span>
+            </label>
+          </div>
+
+          <div class="m3-list-item responsive-row" id="optCensorCharContainer" hidden>
+            <div class="m3-item-text">
+              <span class="m3-item-title" data-i18n="sec1_char_label">Sansür karakteri</span>
+              <span class="m3-item-supporting" data-i18n="sec1_char_sub">Maskelenen harflerin yerine konulacak simge</span>
+            </div>
+            <div class="m3-btn-group" role="radiogroup" aria-label="Maskeleme karakteri" data-i18n-aria-label="aria_censor_char_group" id="optCensorCharGroup">
+              <button type="button" class="m3-seg-btn" data-char="*" role="radio" aria-checked="true">
+                <svg class="seg-check" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span data-i18n="censor_char_star">Yıldız (*)</span>
+              </button>
+              <button type="button" class="m3-seg-btn" data-char="#" role="radio" aria-checked="false">
+                <svg class="seg-check" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span data-i18n="censor_char_hash">Kare (#)</span>
+              </button>
+              <button type="button" class="m3-seg-btn" data-char="•" role="radio" aria-checked="false">
+                <svg class="seg-check" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span data-i18n="censor_char_dot">Nokta (•)</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="m3-list-item responsive-row">
+            <div class="m3-item-text">
+              <span class="m3-item-title" data-i18n="sec1_langs_label">Filtre dilleri</span>
+              <span class="m3-item-supporting" data-i18n="sec1_langs_sub">Hangi dil paketlerinin aktif olacağını seçin</span>
+            </div>
+            <div class="lang-filter-chips" role="group" aria-label="Aktif filtre dilleri" data-i18n-aria-label="aria_filter_lang_group" id="optFilterLangGroup">
+              <button type="button" class="m3-chip-filter" data-filter-lang="tr" aria-pressed="true">
+                <svg class="chip-check" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span data-i18n="lang_pack_tr">Türkçe</span>
+              </button>
+              <button type="button" class="m3-chip-filter" data-filter-lang="en" aria-pressed="true">
+                <svg class="chip-check" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span data-i18n="lang_pack_en">English</span>
+              </button>
+              <button type="button" class="m3-chip-filter" data-filter-lang="de" aria-pressed="true">
+                <svg class="chip-check" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span data-i18n="lang_pack_de">Deutsch</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="m3-list-item">
+            <div class="m3-item-text">
+              <span class="m3-item-title" data-i18n="sec1_page_text_label">Web sayfası metinlerini filtrele</span>
+              <span class="m3-item-supporting" data-i18n="sec1_page_text_sub">Kapatılırsa yalnızca video altyazıları ve ses susturma çalışır</span>
+            </div>
+            <label class="m3-switch" aria-label="Web sayfası metinlerini filtrele" data-i18n-aria-label="aria_filter_page_text">
+              <input type="checkbox" id="optFilterPageText" checked>
+              <span class="m3-switch-track">
+                <span class="m3-switch-thumb">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                </span>
+              </span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Video & Audio -->
+      <section class="settings-section">
+        <h2 class="m3-section-label" data-i18n="sec2_title">Video ve Ses</h2>
+        <div class="m3-list-group">
+          <div class="m3-list-item">
+            <div class="m3-item-leading">
+              <div class="m3-item-icon-wrap" aria-hidden="true">
+                <svg class="m3-icon" viewBox="0 0 24 24"><path d="M16.5 12A4.5 4.5 0 0 0 14 7.97v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51A8.796 8.796 0 0 0 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06a8.99 8.99 0 0 0 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>
+              </div>
+              <div class="m3-item-text">
+                <span class="m3-item-title" data-i18n="sec2_mute_label">Videolarda sesi kıs</span>
+                <span class="m3-item-supporting" data-i18n="sec2_mute_sub">YouTube, Netflix, Prime Video ve Disney+ altyazılarında sesi susturur</span>
+              </div>
+            </div>
+            <label class="m3-switch" aria-label="Videoda sesi kıs" data-i18n-aria-label="aria_mute_audio">
+              <input type="checkbox" id="optMuteAudio" checked>
+              <span class="m3-switch-track">
+                <span class="m3-switch-thumb">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                </span>
+              </span>
+            </label>
+          </div>
+
+          <div class="m3-list-item column" id="delaySettingItem">
+            <div class="slider-header">
+              <div class="m3-item-text">
+                <span class="m3-item-title" data-i18n="sec2_delay_label">Sessizlik tamponu</span>
+                <span class="m3-item-supporting" data-i18n="sec2_delay_sub">Altyazı veya kelime bittikten sonra son hecelerin sızmasını önleyen pay</span>
+              </div>
+              <span id="delayVal" class="value-badge">150 ms</span>
+            </div>
+
+            <div class="m3-slider-control" id="delaySliderControl">
+              <input type="range" id="optUnmuteDelay" class="m3-slider-input" min="0" max="400" step="25" value="150" aria-label="Sessizlik tamponu (milisaniye)" data-i18n-aria-label="aria_unmute_delay">
+              <div class="m3-slider-track-active"></div>
+              <div class="m3-slider-track-inactive"></div>
+              <div class="m3-slider-stop-dot"></div>
+              <div class="m3-slider-handle"></div>
+            </div>
+
+            <div class="slider-scale" aria-hidden="true">
+              <span>0 ms</span>
+              <span>200 ms</span>
+              <span>400 ms</span>
+            </div>
+          </div>
+
+          <div class="m3-list-item" id="expToggleItem">
+            <div class="m3-item-text">
+              <div class="title-with-badge">
+                <span class="m3-item-title" data-i18n="sec2_exp_label">Kelime zamanı tahmini</span>
+                <span class="exp-badge" data-i18n="sec2_exp_badge">Deneysel</span>
+              </div>
+              <span class="m3-item-supporting" data-i18n="sec2_exp_sub">Zaman damgalı altyazılarda (YouTube, HTML5) tüm cümle yerine kelimenin tahmini söyleniş anını susturur</span>
+            </div>
+            <label class="m3-switch" aria-label="Kelime zamanı tahmini" data-i18n-aria-label="aria_exp_word_timing">
+              <input type="checkbox" id="optExpWordTiming">
+              <span class="m3-switch-track">
+                <span class="m3-switch-thumb">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                </span>
+              </span>
+            </label>
+          </div>
+
+          <div class="m3-list-item column" id="expBeforeItem" hidden>
+            <div class="slider-header">
+              <div class="m3-item-text">
+                <span class="m3-item-title" data-i18n="sec2_exp_before_label">Öncesi tampon (Before)</span>
+                <span class="m3-item-supporting" data-i18n="sec2_exp_before_sub">Tahmini küfür anından kaç milisaniye önce ses kapatılsın</span>
+              </div>
+              <span id="expBeforeVal" class="value-badge">250 ms</span>
+            </div>
+
+            <div class="m3-slider-control" id="expBeforeSliderControl">
+              <input type="range" id="optExpBeforeMs" class="m3-slider-input" min="0" max="1000" step="25" value="250" aria-label="Küfür öncesi susturma payı (milisaniye)" data-i18n-aria-label="aria_exp_before">
+              <div class="m3-slider-track-active"></div>
+              <div class="m3-slider-track-inactive"></div>
+              <div class="m3-slider-stop-dot"></div>
+              <div class="m3-slider-handle"></div>
+            </div>
+
+            <div class="slider-scale" aria-hidden="true">
+              <span>0 ms</span>
+              <span>500 ms</span>
+              <span>1000 ms</span>
+            </div>
+          </div>
+
+          <div class="m3-list-item column" id="expAfterItem" hidden>
+            <div class="slider-header">
+              <div class="m3-item-text">
+                <span class="m3-item-title" data-i18n="sec2_exp_after_label">Sonrası tampon (After)</span>
+                <span class="m3-item-supporting" data-i18n="sec2_exp_after_sub">Tahmini küfür bitiminden sonra kaç milisaniye daha sessiz kalsın</span>
+              </div>
+              <span id="expAfterVal" class="value-badge">250 ms</span>
+            </div>
+
+            <div class="m3-slider-control" id="expAfterSliderControl">
+              <input type="range" id="optExpAfterMs" class="m3-slider-input" min="0" max="1000" step="25" value="250" aria-label="Küfür sonrası susturma payı (milisaniye)" data-i18n-aria-label="aria_exp_after">
+              <div class="m3-slider-track-active"></div>
+              <div class="m3-slider-track-inactive"></div>
+              <div class="m3-slider-stop-dot"></div>
+              <div class="m3-slider-handle"></div>
+            </div>
+
+            <div class="slider-scale" aria-hidden="true">
+              <span>0 ms</span>
+              <span>500 ms</span>
+              <span>1000 ms</span>
+            </div>
+
+            <div class="exp-timeline-card" id="expTimelineCard">
+              <div class="exp-timeline-head">
+                <span class="preview-label" data-i18n="sec2_exp_timeline_title">8 sn altyazı önizlemesi (00:30 – 00:38)</span>
+                <span class="exp-timeline-stat" id="expTimelineStat"></span>
+              </div>
+              <div class="exp-timeline-bar" aria-hidden="true">
+                <div class="exp-timeline-mute" id="expTimelineMute"></div>
+                <div class="exp-timeline-word" id="expTimelineWord"></div>
+              </div>
+              <div class="exp-timeline-axis" aria-hidden="true">
+                <span>00:30.0</span>
+                <span>00:34.0</span>
+                <span>00:38.0</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Custom Words & Exemptions -->
+      <section class="settings-section">
+        <h2 class="m3-section-label" data-i18n="sec3_title">Özel Kurallar ve Muafiyetler</h2>
+        <div class="m3-list-group">
+          <div class="m3-list-item column">
+            <div class="m3-item-text">
+              <span class="m3-item-title" data-i18n="sec3_custom_block_label">Özel engellenen kelimeler</span>
+              <span class="m3-item-supporting" data-i18n="sec3_custom_block_sub">Yerleşik listeye ek olarak engellenecek ve susturulacak kelimeler</span>
+            </div>
+
+            <div class="whitelist-composer">
+              <div class="m3-text-field" id="customBlockedFieldWrap">
+                <input
+                  type="text"
+                  id="customBlockedInput"
+                  class="m3-input"
+                  autocomplete="off"
+                  spellcheck="false"
+                  placeholder="örn. spoiler veya özel kelime"
+                  data-i18n-placeholder="sec3_custom_block_placeholder"
+                >
+              </div>
+              <button id="addCustomBlockedBtn" class="m3-btn m3-btn-tonal" type="button">
+                <svg class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+                <span data-i18n="sec3_btn_add">Ekle</span>
+              </button>
+            </div>
+            <p id="customBlockedError" class="field-error" role="alert" hidden></p>
+
+            <div class="m3-chip-group" id="customBlockedPills"></div>
+          </div>
+
+          <div class="m3-list-item column">
+            <div class="m3-item-text">
+              <span class="m3-item-title" data-i18n="sec3_custom_allow_label">Özel izin verilen kelimeler</span>
+              <span class="m3-item-supporting" data-i18n="sec3_custom_allow_sub">CleanWeb tarafından asla engellenmeyecek kişisel istisna kelimeleri</span>
+            </div>
+
+            <div class="whitelist-composer">
+              <div class="m3-text-field" id="customAllowedFieldWrap">
+                <input
+                  type="text"
+                  id="customAllowedInput"
+                  class="m3-input"
+                  autocomplete="off"
+                  spellcheck="false"
+                  placeholder="örn. özel terim veya ad"
+                  data-i18n-placeholder="sec3_custom_allow_placeholder"
+                >
+              </div>
+              <button id="addCustomAllowedBtn" class="m3-btn m3-btn-tonal" type="button">
+                <svg class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+                <span data-i18n="sec3_btn_add">Ekle</span>
+              </button>
+            </div>
+            <p id="customAllowedError" class="field-error" role="alert" hidden></p>
+
+            <div class="m3-chip-group" id="customAllowedPills"></div>
+          </div>
+
+          <div class="m3-list-item column">
+            <div class="m3-item-text">
+              <span class="m3-item-title" data-i18n="sec3_ai_label">Yapay zeka platformları</span>
+              <span class="m3-item-supporting" data-i18n="sec3_ai_sub">Kod ve diyalog akışını korumak için otomatik muaftır</span>
+            </div>
+            <div class="m3-chip-group" id="aiPills"></div>
+          </div>
+
+          <div class="m3-list-item column">
+            <div class="m3-item-text">
+              <span class="m3-item-title" data-i18n="sec3_whitelist_label">Özel alan adı beyaz listesi</span>
+              <span class="m3-item-supporting" data-i18n="sec3_whitelist_sub">Filtrelemenin devre dışı bırakılacağı alan adları (alt alan adlarını da kapsar)</span>
+            </div>
+
+            <div class="whitelist-composer">
+              <div class="m3-text-field" id="whitelistFieldWrap">
+                <input
+                  type="text"
+                  id="whitelistInput"
+                  class="m3-input"
+                  autocomplete="off"
+                  spellcheck="false"
+                  placeholder="örn. github.com"
+                  data-i18n-placeholder="sec3_input_placeholder"
+                >
+              </div>
+              <button id="addWhitelistBtn" class="m3-btn m3-btn-tonal" type="button">
+                <svg class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+                <span data-i18n="sec3_btn_add">Ekle</span>
+              </button>
+            </div>
+            <p id="whitelistError" class="field-error" role="alert" hidden></p>
+
+            <div class="m3-chip-group" id="whitelistPills"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Backup & Reset -->
+      <section class="settings-section">
+        <h2 class="m3-section-label" data-i18n="sec4_title">Yedekleme ve Sıfırlama</h2>
+        <div class="m3-list-group">
+          <div class="m3-list-item column">
+            <div class="m3-item-text">
+              <span class="m3-item-title" data-i18n="sec4_backup_label">Ayarları dışa veya içe aktar</span>
+              <span class="m3-item-supporting" data-i18n="sec4_backup_sub">Beyaz listenizi, özel kelimelerinizi ve ses tamponlarınızı cihazlar arasında taşıyın</span>
+            </div>
+            <div class="backup-actions">
+              <button id="exportSettingsBtn" class="m3-btn m3-btn-tonal" type="button">
+                <svg class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                <span data-i18n="sec4_btn_export">Dışa Aktar (JSON)</span>
+              </button>
+              <button id="importSettingsBtn" class="m3-btn m3-btn-tonal" type="button">
+                <svg class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16h6v-6h4l-7-7-7 7h4v6zm-4 2h14v2H5v-2z"/></svg>
+                <span data-i18n="sec4_btn_import">İçe Aktar</span>
+              </button>
+              <button id="resetSettingsBtn" class="m3-btn m3-btn-outlined danger-btn" type="button">
+                <svg class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.65 6.35A7.958 7.958 0 0 0 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0 1 12 18c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+                <span id="resetSettingsLabel" data-i18n="sec4_btn_reset">Varsayılana Sıfırla</span>
+              </button>
+              <input type="file" id="importFileInput" accept=".json,application/json" hidden>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- M3 Snackbar -->
+  <div id="saveToast" class="m3-snackbar" role="status" aria-live="polite">
+    <svg class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+    <span id="saveToastText" data-i18n="toast_saved">Ayarlar kaydedildi</span>
+  </div>
+
+  <!-- M3 Expressive User Guide Dialog -->
+  <div id="userManualModal" class="dialog-scrim" role="dialog" aria-modal="true" aria-labelledby="manualDialogTitle" hidden>
+    <div class="dialog-surface">
+      <div class="dialog-header">
+        <div class="dialog-title-cluster">
+          <div class="m3-item-icon-wrap" aria-hidden="true">
+            <svg class="m3-icon" viewBox="0 0 24 24"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 18H7c-.55 0-1-.45-1-1V5c0-.55.45-1 1-1h2v7l2.5-1.5L14 11V4h3c.55 0 1 .45 1 1v14c0 .55-.45 1-1 1z"/></svg>
+          </div>
+          <h2 id="manualDialogTitle" class="dialog-title" data-i18n="modal_manual_title">CleanWeb Kullanım Kılavuzu</h2>
+        </div>
+        <button id="closeManualBtn" class="m3-icon-btn" type="button" data-i18n-title="modal_close" title="Kapat" aria-label="Kapat">
+          <svg class="m3-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </div>
+
+      <div class="dialog-body">
+        <article class="guide-card">
+          <h3 class="guide-title" data-i18n="manual_ch1_title">1. Üç Katmanlı Sıfır-Takılmalı Motor</h3>
+          <p class="guide-desc" data-i18n="manual_ch1_desc"></p>
+          <div class="guide-sub">
+            <strong data-i18n="manual_ch1_tier1_title"></strong>
+            <span data-i18n="manual_ch1_tier1_desc"></span>
+          </div>
+          <div class="guide-sub">
+            <strong data-i18n="manual_ch1_tier2_title"></strong>
+            <span data-i18n="manual_ch1_tier2_desc"></span>
+          </div>
+        </article>
+
+        <article class="guide-card">
+          <h3 class="guide-title" data-i18n="manual_ch2_title">2. Metin Modları, Dil Paketleri ve Özel Kelimeler</h3>
+          <div class="guide-sub">
+            <strong data-i18n="manual_ch2_remove_title"></strong>
+            <span data-i18n="manual_ch2_remove_desc"></span>
+          </div>
+          <div class="guide-sub">
+            <strong data-i18n="manual_ch2_custom_title"></strong>
+            <span data-i18n="manual_ch2_custom_desc"></span>
+          </div>
+        </article>
+
+        <article class="guide-card">
+          <h3 class="guide-title" data-i18n="manual_ch3_title">3. Video Ses Susturma ve Standart Tampon</h3>
+          <p class="guide-desc" data-i18n="manual_ch3_desc"></p>
+        </article>
+
+        <article class="guide-card">
+          <h3 class="guide-title" data-i18n="manual_ch4_title">4. Deneysel Kelime Zamanı Tahmini</h3>
+          <p class="guide-desc" data-i18n="manual_ch4_desc"></p>
+        </article>
+
+        <article class="guide-card">
+          <h3 class="guide-title" data-i18n="manual_ch5_title">5. Muafiyetler, Yedekleme ve Gizlilik</h3>
+          <p class="guide-desc" data-i18n="manual_ch5_desc"></p>
+        </article>
+      </div>
+
+      <div class="dialog-footer">
+        <button id="closeManualBottomBtn" class="m3-btn m3-btn-filled" type="button" data-i18n="modal_close">Kapat</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="shared.js"></script>
+  <script src="rules.js"></script>
+  <script src="timedtext.js"></script>
+  <script src="i18n.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

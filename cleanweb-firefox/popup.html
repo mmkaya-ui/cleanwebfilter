@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="popup_title">CleanWeb</title>
+  <link rel="stylesheet" href="m3-tokens.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-shell">
+    <!-- Top App Bar -->
+    <header class="top-bar">
+      <div class="brand-cluster">
+        <span class="brand-title" data-i18n="popup_title">CleanWeb</span>
+        <span class="version-pill" id="versionPill" hidden></span>
+      </div>
+      <div class="top-actions">
+        <div class="m3-btn-group compact" role="radiogroup" aria-label="Dil seçimi" data-i18n-aria-label="aria_lang_group" id="langGroup">
+          <button type="button" class="m3-seg-btn" data-lang="tr" role="radio" aria-checked="true">TR</button>
+          <button type="button" class="m3-seg-btn" data-lang="en" role="radio" aria-checked="false">EN</button>
+          <button type="button" class="m3-seg-btn" data-lang="de" role="radio" aria-checked="false">DE</button>
+        </div>
+        <button id="openManualPopupBtn" class="m3-icon-btn" type="button" data-i18n-title="title_user_manual" title="Kullanım kılavuzunu aç" aria-label="Kullanım kılavuzunu aç">
+          <svg class="m3-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 18H7c-.55 0-1-.45-1-1V5c0-.55.45-1 1-1h2v7l2.5-1.5L14 11V4h3c.55 0 1 .45 1 1v14c0 .55-.45 1-1 1z"/></svg>
+        </button>
+        <button id="openOptionsBtn" class="m3-icon-btn" type="button" data-i18n-title="title_options" title="Gelişmiş ayarları aç" aria-label="Gelişmiş ayarları aç">
+          <svg class="m3-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96a7.03 7.03 0 0 0-1.62-.94l-.36-2.54a.484.484 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.49.49 0 0 0-.59.22L2.74 8.87a.48.48 0 0 0 .12.61l2.03 1.58c-.04.31-.06.63-.06.94s.02.63.06.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32a.49.49 0 0 0-.12-.61l-2.01-1.58zM12 15.6A3.6 3.6 0 1 1 12 8.4a3.6 3.6 0 0 1 0 7.2z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Expressive Hero Protection Card -->
+    <section id="heroCard" class="hero-card state-active" aria-live="polite">
+      <div class="hero-leading">
+        <div class="scallop-emblem" aria-hidden="true">
+          <svg class="scallop-bg" viewBox="0 0 48 48">
+            <path d="M24 2c2.8 0 4.5 3.1 7.1 4.2 2.6 1.1 6 .2 8 2.2s1.1 5.4 2.2 8C42.4 19 45.5 20.7 45.5 23.5S42.4 28 41.3 30.6c-1.1 2.6-.2 6-2.2 8s-5.4 1.1-8 2.2C28.5 41.9 26.8 45 24 45s-4.5-3.1-7.1-4.2c-2.6-1.1-6-.2-8-2.2s-1.1-5.4-2.2-8C5.6 28 2.5 26.3 2.5 23.5S5.6 19 6.7 16.4c1.1-2.6.2-6 2.2-8s5.4-1.1 8-2.2C19.5 5.1 21.2 2 24 2z"/>
+          </svg>
+          <svg id="heroIconShield" class="scallop-fg" viewBox="0 0 24 24"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-1.06 13.54L7.4 12l1.41-1.41 2.12 2.12 4.24-4.24 1.41 1.41-5.64 5.66z"/></svg>
+          <svg id="heroIconBolt" class="scallop-fg" viewBox="0 0 24 24" hidden><path d="M11 21h-1l1-7H7.5c-.88 0-.33-.75-.31-.78C8.48 10.94 10.42 7.54 13.01 3h1l-1 7h3.51c.4 0 .62.19.4.66C12.97 17.55 11 21 11 21z"/></svg>
+        </div>
+        <div class="hero-copy">
+          <div class="hero-title-row">
+            <h1 id="heroTitle" class="hero-title" data-i18n="filter_status_title">Koruma açık</h1>
+            <span id="statusBadge" class="status-pill" data-i18n="badge_active">Aktif</span>
+          </div>
+          <p id="masterStatusText" class="hero-desc" data-i18n="filter_status_desc_on">TR · EN · DE bağlam duyarlı filtre çalışıyor</p>
+        </div>
+      </div>
+      <label class="m3-switch" aria-label="CleanWeb korumasını aç veya kapat" data-i18n-aria-label="aria_master_toggle">
+        <input type="checkbox" id="masterToggle" checked>
+        <span class="m3-switch-track">
+          <span class="m3-switch-thumb">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+          </span>
+        </span>
+      </label>
+    </section>
+
+    <!-- Expressive Editorial Stat Cards -->
+    <section class="stats-grid" aria-label="İstatistikler" data-i18n-aria-label="aria_stats_section">
+      <div class="stat-tile">
+        <span class="stat-value" id="pageCount">0</span>
+        <span class="stat-label" data-i18n="stat_on_page">Bu sayfada</span>
+      </div>
+      <div class="stat-tile">
+        <span class="stat-value" id="totalCount">0</span>
+        <span class="stat-label" data-i18n="stat_total_blocked">Toplam engellenen</span>
+      </div>
+    </section>
+
+    <!-- Current Site Section -->
+    <section>
+      <div class="m3-section-label" data-i18n="section_site">Bu Site</div>
+      <div class="m3-list-group">
+        <div class="m3-list-item">
+          <div class="m3-item-leading">
+            <div class="m3-item-icon-wrap" aria-hidden="true">
+              <svg class="m3-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+            </div>
+            <div class="m3-item-text">
+              <span class="m3-item-title site-hostname" id="currentSite" data-i18n="site_loading">Sayfa yükleniyor...</span>
+              <span class="m3-item-supporting" id="siteSubText" data-i18n="disable_on_this_site">Bu sitede filtreyi kapat</span>
+            </div>
+          </div>
+          <label class="m3-switch" id="siteToggleLabel" aria-label="Bu sitede filtreyi kapat" data-i18n-aria-label="aria_site_toggle">
+            <input type="checkbox" id="siteWhitelistToggle">
+            <span class="m3-switch-track">
+              <span class="m3-switch-thumb">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              </span>
+            </span>
+          </label>
+        </div>
+
+        <div id="siteExclusionNotice" class="m3-list-item notice-row" hidden>
+          <div class="m3-item-leading">
+            <svg class="m3-icon notice-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+            <span id="siteNoticeText" class="notice-text" data-i18n="ai_exclusion_notice">Yapay zeka istisna listesinde — kodlama akışı korunur</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Controls Section -->
+    <section>
+      <div class="m3-section-label" data-i18n="section_quick">Hızlı Kontroller</div>
+      <div class="m3-list-group">
+        <!-- Filter Mode Connected Button Group -->
+        <div class="m3-list-item column">
+          <div class="row-between">
+            <span class="m3-item-title" data-i18n="pref_filter_mode">Filtreleme modu</span>
+          </div>
+          <div class="m3-btn-group full-width" role="radiogroup" aria-label="Filtreleme modu" data-i18n-aria-label="aria_filter_mode_group" id="filterModeGroup">
+            <button type="button" class="m3-seg-btn" data-mode="remove" role="radio" aria-checked="false">
+              <svg class="seg-check" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="mode_remove_short">Temizle</span>
+            </button>
+            <button type="button" class="m3-seg-btn" data-mode="censor" role="radio" aria-checked="false">
+              <svg class="seg-check" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="mode_censor_short">Sansürle</span>
+            </button>
+            <button type="button" class="m3-seg-btn" data-mode="substitute" role="radio" aria-checked="true">
+              <svg class="seg-check" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="mode_substitute_short">Değiştir</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Preserve First Letter (Censor mode only) -->
+        <div class="m3-list-item" id="preserveFirstRow" hidden>
+          <div class="m3-item-text">
+            <span class="m3-item-title" data-i18n="pref_preserve_first">İlk harfi koru</span>
+            <span class="m3-item-supporting" data-i18n="pref_preserve_first_sub">Örn. s*** veya f*** biçiminde göster</span>
+          </div>
+          <label class="m3-switch" aria-label="İlk harfi koru" data-i18n-aria-label="aria_preserve_first">
+            <input type="checkbox" id="preserveFirstToggle">
+            <span class="m3-switch-track">
+              <span class="m3-switch-thumb">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              </span>
+            </span>
+          </label>
+        </div>
+
+        <!-- Censor Character Connected Button Group (Censor mode only) -->
+        <div class="m3-list-item" id="censorCharRow" hidden>
+          <span class="m3-item-title" data-i18n="pref_censor_char">Maskeleme karakteri</span>
+          <div class="m3-btn-group compact" role="radiogroup" aria-label="Maskeleme karakteri" data-i18n-aria-label="aria_censor_char_group" id="censorCharGroup">
+            <button type="button" class="m3-seg-btn char-seg" data-char="*" role="radio" aria-checked="true">*</button>
+            <button type="button" class="m3-seg-btn char-seg" data-char="#" role="radio" aria-checked="false">#</button>
+            <button type="button" class="m3-seg-btn char-seg" data-char="•" role="radio" aria-checked="false">•</button>
+          </div>
+        </div>
+
+        <!-- Mute Video Audio -->
+        <div class="m3-list-item">
+          <div class="m3-item-leading">
+            <div class="m3-item-icon-wrap" aria-hidden="true">
+              <svg class="m3-icon" viewBox="0 0 24 24"><path d="M16.5 12A4.5 4.5 0 0 0 14 7.97v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51A8.796 8.796 0 0 0 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06a8.99 8.99 0 0 0 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>
+            </div>
+            <div class="m3-item-text">
+              <span class="m3-item-title" data-i18n="pref_mute_audio">Videoda sesi kıs</span>
+              <span class="m3-item-supporting" data-i18n="pref_mute_audio_sub">Altyazı küfürlerinde sesi otomatik sustur</span>
+            </div>
+          </div>
+          <label class="m3-switch" aria-label="Videoda sesi kıs" data-i18n-aria-label="aria_mute_audio">
+            <input type="checkbox" id="muteAudioToggle" checked>
+            <span class="m3-switch-track">
+              <span class="m3-switch-thumb">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              </span>
+            </span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Action Bar -->
+    <footer class="popup-footer">
+      <div class="action-row">
+        <button id="reloadBtn" class="m3-btn m3-btn-tonal action-btn" type="button">
+          <svg class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.65 6.35A7.958 7.958 0 0 0 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0 1 12 18c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+          <span data-i18n="btn_rescan">Yeniden Tara</span>
+        </button>
+        <button id="openOptionsBigBtn" class="m3-btn m3-btn-filled action-btn" type="button">
+          <svg class="m3-icon m3-icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17v2h6v-2H3zM3 5v2h10V5H3zm10 16v-2h8v-2h-8v-2h-2v6h2zM7 9v2H3v2h4v2h2V9H7zm14 4v-2H11v2h10zm-6-4h2V7h4V5h-4V3h-2v6z"/></svg>
+          <span data-i18n="btn_open_options">Gelişmiş Ayarlar</span>
+        </button>
+      </div>
+      <div class="footer-meta" data-i18n="footer_note">TR · EN · DE · Sıfır veri toplama</div>
+    </footer>
+  </div>
+
+  <script src="shared.js"></script>
+  <script src="i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

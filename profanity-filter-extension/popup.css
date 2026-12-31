@@ -1,0 +1,311 @@
+﻿/**
+ * CleanWeb - Material 3 Expressive Popup Stylesheet (Desktop & Android Mobile)
+ */
+
+body {
+  width: 368px;
+  min-width: 320px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 12px 12px 16px;
+  user-select: none;
+}
+
+@media (max-width: 367px), (pointer: coarse) {
+  body {
+    width: 100%;
+    min-width: 0;
+    max-width: 480px;
+    padding: 12px 12px 20px;
+  }
+}
+
+.popup-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Top App Bar */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  padding: 0 2px;
+}
+
+.brand-cluster {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.brand-title {
+  font: var(--md-sys-typescale-title-large);
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  color: var(--md-sys-color-on-surface);
+}
+
+.version-pill {
+  font: var(--md-sys-typescale-label-small);
+  padding: 3px 8px;
+  border-radius: var(--md-sys-shape-full);
+  background-color: var(--md-sys-color-surface-container-highest);
+  color: var(--md-sys-color-on-surface-variant);
+  font-variant-numeric: tabular-nums;
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+}
+
+#langGroup.m3-btn-group.compact .m3-seg-btn {
+  min-width: 38px;
+  padding: 0 8px;
+}
+
+/* Expressive Hero Protection Card */
+.hero-card {
+  border-radius: var(--md-sys-shape-xl);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  transition:
+    background-color var(--md-sys-motion-effects-default),
+    color var(--md-sys-motion-effects-default);
+}
+
+.hero-card.state-active {
+  background-color: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+
+.hero-card.state-turbo {
+  background-color: var(--md-sys-color-tertiary-container);
+  color: var(--md-sys-color-on-tertiary-container);
+}
+
+.hero-card.state-paused {
+  background-color: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface);
+}
+
+.hero-leading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1;
+}
+
+/* M3 Expressive 8-Scallop Badge Emblem */
+.scallop-emblem {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scallop-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: var(--md-sys-color-primary);
+  transition: transform var(--md-sys-motion-spring-default), fill var(--md-sys-motion-effects-default);
+}
+
+.hero-card.state-turbo .scallop-bg {
+  fill: var(--md-sys-color-tertiary);
+  transform: rotate(15deg);
+}
+
+.hero-card.state-paused .scallop-bg {
+  fill: var(--md-sys-color-outline);
+  transform: rotate(22.5deg) scale(0.92);
+}
+
+.scallop-fg {
+  position: relative;
+  z-index: 1;
+  width: 22px;
+  height: 22px;
+  fill: var(--md-sys-color-on-primary);
+}
+
+.hero-card.state-turbo .scallop-fg {
+  fill: var(--md-sys-color-on-tertiary);
+}
+
+.hero-card.state-paused .scallop-fg {
+  fill: var(--md-sys-color-surface);
+}
+
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.hero-title-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.hero-title {
+  font: var(--md-sys-typescale-title-medium);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.status-pill {
+  font: var(--md-sys-typescale-label-small);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: var(--md-sys-shape-full);
+  background-color: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+}
+
+.hero-card.state-turbo .status-pill {
+  background-color: var(--md-sys-color-tertiary);
+  color: var(--md-sys-color-on-tertiary);
+}
+
+.hero-card.state-paused .status-pill {
+  background-color: var(--md-sys-color-outline);
+  color: var(--md-sys-color-surface);
+}
+
+.hero-desc {
+  font: var(--md-sys-typescale-body-small);
+  opacity: 0.86;
+}
+
+/* Expressive Editorial Stat Cards */
+.stats-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px;
+}
+
+.stat-tile {
+  background-color: var(--m3-card-bg);
+  border-radius: var(--md-sys-shape-lg-inc);
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.stat-value {
+  font: var(--md-sys-typescale-headline-small);
+  font-size: 26px;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+  color: var(--md-sys-color-primary);
+}
+
+.stat-label {
+  font: var(--md-sys-typescale-label-medium);
+  font-weight: 500;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+/* Site & Quick Control specifics */
+.site-hostname {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.notice-row {
+  background-color: var(--md-sys-color-tertiary-container);
+  color: var(--md-sys-color-on-tertiary-container);
+  padding: 10px 14px;
+}
+
+.notice-icon {
+  width: 18px;
+  height: 18px;
+  color: var(--md-sys-color-tertiary);
+}
+
+.notice-text {
+  font: var(--md-sys-typescale-body-small);
+  font-weight: 500;
+}
+
+.row-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.m3-btn-group.compact .char-seg {
+  min-width: 48px;
+  min-height: 48px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+#censorCharRow {
+  flex-wrap: wrap;
+}
+
+#filterModeGroup .m3-seg-btn {
+  padding: 0 8px;
+  font: var(--md-sys-typescale-label-medium);
+  white-space: nowrap;
+}
+
+/* Bottom Action Row */
+.popup-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 2px;
+}
+
+.action-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 8px;
+}
+
+.action-btn {
+  width: 100%;
+  min-width: 0;
+  padding: 0 12px;
+  font: var(--md-sys-typescale-label-medium);
+  line-height: 1.2;
+  text-align: center;
+}
+
+.footer-meta {
+  text-align: center;
+  font: var(--md-sys-typescale-label-small);
+  font-weight: 500;
+  color: var(--md-sys-color-on-surface-variant);
+  letter-spacing: 0.01em;
+}
