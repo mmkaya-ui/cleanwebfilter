@@ -359,12 +359,11 @@
 
       openOptionsPage() {
         if (raw && raw.runtime && typeof raw.runtime.openOptionsPage === 'function') {
-          return callApi(raw.runtime, 'openOptionsPage', []).then(() => undefined).catch(() => undefined);
+          return callApi(raw.runtime, 'openOptionsPage', [])
+            .then(() => undefined)
+            .catch(() => this.openTab(this.getRuntimeUrl('options.html')));
         }
-        if (typeof window !== 'undefined') {
-          window.open(this.getRuntimeUrl('options.html'));
-        }
-        return Promise.resolve();
+        return this.openTab(this.getRuntimeUrl('options.html'));
       },
 
       openTab(url) {
@@ -372,7 +371,11 @@
           if (typeof window !== 'undefined') window.open(url, '_blank');
           return Promise.resolve();
         }
-        return callApi(raw.tabs, 'create', [{ url }]).then(() => undefined).catch(() => undefined);
+        return callApi(raw.tabs, 'create', [{ url, active: true }])
+          .then(() => undefined)
+          .catch(() => {
+            if (typeof window !== 'undefined') window.open(url, '_blank');
+          });
       },
 
       getRuntimeUrl(path) {

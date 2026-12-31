@@ -167,12 +167,16 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
   }
 
-  // Wire navigation actions
-  const openOptions = () => extApi.openOptionsPage();
+  // Wire navigation actions (close popup after opening tab so mobile full-screen popups dismiss cleanly)
+  const openOptions = async () => {
+    await extApi.openOptionsPage();
+    window.close();
+  };
   openOptionsBtn.addEventListener('click', openOptions);
   openOptionsBigBtn.addEventListener('click', openOptions);
-  openManualPopupBtn.addEventListener('click', () => {
-    extApi.openTab(extApi.getRuntimeUrl('options.html#manual'));
+  openManualPopupBtn.addEventListener('click', async () => {
+    await extApi.openTab(extApi.getRuntimeUrl('options.html#manual'));
+    window.close();
   });
 
   // Language switcher
