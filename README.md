@@ -4,7 +4,7 @@
 
 ### Context-Aware Multilingual Profanity Filter & Zero-Stutter Video Audio Muter
 
-[![Gecko MV2](https://img.shields.io/badge/Gecko%20MV2-v3.4.3-orange?style=for-the-badge)](cleanweb-firefox/)
+[![Gecko MV2](https://img.shields.io/badge/Gecko%20MV2-v3.4.4-orange?style=for-the-badge)](cleanweb-firefox/)
 [![Chromium MV3](https://img.shields.io/badge/Chromium%20MV3-v2.4.4-4285F4?style=for-the-badge)](profanity-filter-extension/)
 [![Languages](https://img.shields.io/badge/Languages-EN%20%C2%B7%20TR%20%C2%B7%20DE-10b981?style=for-the-badge)](#2-language--evasion-coverage)
 [![Tests](https://img.shields.io/badge/Tests-68%20%2F%2068%20Passing-22c55e?style=for-the-badge)](#-testing--reproducible-builds)
@@ -25,10 +25,10 @@ This repository contains every edition of CleanWeb plus a companion configuratio
 
 | Edition | Path | Version | Target Browsers | Ready-to-Install Package |
 | :--- | :--- | :---: | :--- | :--- |
-| **CleanWeb (AMO Public Listed)** | [`cleanweb-firefox/`](cleanweb-firefox/) | `3.4.3` | Gecko Desktop & Android (`142.0+`, ID `cleanweb@mmkaya.github.io`) | [`releases/cleanweb-amo-public.zip`](releases/cleanweb-amo-public.zip) (`129 KB`, `132,010 B`) |
-| **CleanWeb v3 (Gecko Unlisted)** | [`cleanweb-firefox/`](cleanweb-firefox/) | `3.4.3` | Gecko Desktop & Android (`142.0+`, ID `cleanweb-v3@mmkaya.github.io`) | [`releases/cleanweb-firefox-v3.zip`](releases/cleanweb-firefox-v3.zip) (`129 KB`, `132,000 B`) |
+| **CleanWeb (AMO Public Listed)** | [`cleanweb-firefox/`](cleanweb-firefox/) | `3.4.4` | Gecko Desktop & Android (`142.0+`, ID `cleanweb@mmkaya.github.io`) | [`releases/cleanweb-amo-public.zip`](releases/cleanweb-amo-public.zip) (`129 KB`, `132,010 B`) |
+| **CleanWeb v3 (Gecko Unlisted)** | [`cleanweb-firefox/`](cleanweb-firefox/) | `3.4.4` | Gecko Desktop & Android (`142.0+`, ID `cleanweb-v3@mmkaya.github.io`) | [`releases/cleanweb-firefox-v3.zip`](releases/cleanweb-firefox-v3.zip) (`129 KB`, `132,001 B`) |
 | **CleanWeb Filter (Chromium MV3)** | [`profanity-filter-extension/`](profanity-filter-extension/) | `2.4.4` | Chrome, Edge, Brave, Opera, Vivaldi | [`releases/profanity-filter-extension.zip`](releases/profanity-filter-extension.zip) (`132 KB`, `135,563 B`) |
-| **APF Companion Ruleset** | [`apf-settings.json`](apf-settings.json) | `v3.4.3` | Advanced Profanity Filter import (`matchMethod: 3` Unicode `giu`) | [`apf-settings.json`](apf-settings.json) (`20 KB`, `20,393 B`) |
+| **APF Companion Ruleset** | [`apf-settings.json`](apf-settings.json) | `v3.4.4` | Advanced Profanity Filter import (`matchMethod: 3` Unicode `giu`) | [`apf-settings.json`](apf-settings.json) (`20 KB`, `20,393 B`) |
 
 All 15 shared core files (`rules.js`, `shared.js`, `timedtext.js`, `content.js`, `i18n.js`, popup, options, tokens, icons) are **100% SHA-256 byte-for-byte identical** across the Gecko MV2 and Chromium MV3 editions.
 
@@ -82,16 +82,16 @@ All 15 shared core files (`rules.js`, `shared.js`, `timedtext.js`, `content.js`,
 
 ## 📊 Benchmarks & Verification
 
-All numbers below were measured on `v3.4.3` / `v2.4.4` using the built-in test suite and 10 full-length feature-film subtitle files across EN, DE, and TR.
+All numbers below were measured on `v3.4.4` / `v2.4.4` using the built-in test suite and 10 full-length feature-film subtitle files across EN, DE, and TR.
 
 ### Accuracy (Head-to-Head)
 
 | Benchmark Suite | Engine | Precision | Recall | FPR | F1 |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **240-Case Trilingual Suite** *(120 Clean / 120 Profane — EN/TR/DE/Tech/Obf)* | **CleanWeb `v3.4.3`** | **100.00%** | **100.00%** | **0.00%** | **1.0000** |
+| **240-Case Trilingual Suite** *(120 Clean / 120 Profane — EN/TR/DE/Tech/Obf)* | **CleanWeb `v3.4.4`** | **100.00%** | **100.00%** | **0.00%** | **1.0000** |
 | 240-Case Trilingual Suite | APF + [`apf-settings.json`](apf-settings.json) | 88.19% | 93.33% | 12.50% | 0.9069 |
 | 240-Case Trilingual Suite | APF Default (32 EN words) | 60.47% | 21.67% | 14.17% | 0.3190 |
-| **100-Case Hard Evasion & Movie Suite** *(60 Profane / 40 FP Guards)* | **CleanWeb `v3.4.3`** | **100.00%** | **100.00%** | **0.00%** | **1.0000** |
+| **100-Case Hard Evasion & Movie Suite** *(60 Profane / 40 FP Guards)* | **CleanWeb `v3.4.4`** | **100.00%** | **100.00%** | **0.00%** | **1.0000** |
 | 100-Case Hard Evasion & Movie Suite | APF + [`apf-settings.json`](apf-settings.json) | 100.00% | 91.67% | 0.00% | 0.9565 |
 
 ### Real-World Movie Corpus & Performance

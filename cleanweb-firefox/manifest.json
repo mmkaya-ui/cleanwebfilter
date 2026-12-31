@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "CleanWeb v3",
-  "version": "3.4.3",
+  "version": "3.4.4",
   "description": "Bağlam farkındalıklı TR/EN/DE içerik filtresi, ağ-katmanı kelime-bazlı YouTube susturma ve sıfır takılmalı motor.",
   "browser_specific_settings": {
     "gecko": {
