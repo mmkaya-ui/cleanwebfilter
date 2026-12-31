@@ -2,20 +2,27 @@
  * CleanWeb - Material 3 Expressive Popup Stylesheet (Desktop & Android Mobile)
  */
 
+html,
 body {
-  width: 368px;
-  min-width: 320px;
-  max-width: 100%;
+  width: 380px;
+  min-width: 380px;
   margin: 0 auto;
+}
+
+body {
   padding: 12px 12px 16px;
   user-select: none;
 }
 
-@media (max-width: 367px), (pointer: coarse) {
+@media (hover: none) and (pointer: coarse) {
+  html,
   body {
     width: 100%;
     min-width: 0;
     max-width: 480px;
+  }
+
+  body {
     padding: 12px 12px 20px;
   }
 }
